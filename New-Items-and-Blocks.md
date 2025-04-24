@@ -1,3 +1,2 @@
-# New Items and Blocks
-## New Items
-## New Blocks
+# New Items
+# New Blocks
