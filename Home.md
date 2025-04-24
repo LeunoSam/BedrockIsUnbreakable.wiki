@@ -1,5 +1,7 @@
 # This Bedrock is Unwikiable!
 
+`Wiki is still work in progress!`
+
 This is the wiki of **This Bedrock is Unbreakable!**, which is subdivided into the following pages:
 
 1. [Items and Blocks](https://github.com/LeunoSam/BedrockIsUnbreakable/wiki/Items-and-Blocks)
