@@ -5,7 +5,7 @@
 |-|-|
 |**Item**|insert picture|
 |**Recipe**|-|
-|**Obtain**|Kill [Blue Slimes](https://github.com/LeunoSam/BedrockIsUnbreakable/wiki/Blue-Slime)|
+|**Obtain**|Kill [Blue Slimes](blue-slime)|
 |**Use**|Craft [Tools](tools-and-weapons#tools), a [Blue Slime Block](#blue-slime-block) or a normal Slimeball with Yellow Dye|
 
 ## Blue Slime Spawn Egg
@@ -15,7 +15,7 @@
 |**Item**|insert picture|
 |**Recipe**|-|
 |**Obtain**|Cheats or Creative Mode|
-|**Use**|Spawn [Blue Slimes](https://github.com/LeunoSam/BedrockIsUnbreakable/wiki/Blue-Slime)|
+|**Use**|Spawn [Blue Slimes](blue-slime)|
 
 ## Crying Obsidian Ingot
 
@@ -33,7 +33,7 @@
 |**Item**|insert picture|
 |**Recipe**|insert picture|
 |**Obtain**|Smelt Obsidian in a Furnace or Blast Furnace|
-|**Use**|Crafted [Obsidian Iron Alloy](#obsidian-iron-alloy), [Obsidian Stick](#obsidian-stick), [Block of Obsidian](#block-of-obsidian) or [Tools](https://github.com/LeunoSam/BedrockIsUnbreakable/wiki/Tools-and-Weapons#tools)|
+|**Use**|Crafted [Obsidian Iron Alloy](#obsidian-iron-alloy), [Obsidian Stick](#obsidian-stick), [Block of Obsidian](#block-of-obsidian) or [Tools](tools-and-weapons#tools)|
 
 ## Obsidian Iron Alloy
 
@@ -42,7 +42,7 @@
 |**Item**|insert picture|
 |**Recipe**|insert picture|
 |**Obtain**|Craft with Iron, [Obsidian Ingot](#obsidian-ingot) and [Crying Obsidian Ingot](#crying-obsidian-ingot)|
-|**Use**|Craft [Obsidian Iron Alloy](#obsidian-iron-alloy), [Obsidian Stick](#obsidian-stick), [Block of Obsidian](#block-of-obsidian) or [Tools](https://github.com/LeunoSam/BedrockIsUnbreakable/wiki/Tools-and-Weapons#tools)|
+|**Use**|Craft [Obsidian Iron Alloy](#obsidian-iron-alloy), [Obsidian Stick](#obsidian-stick), [Block of Obsidian](#block-of-obsidian) or [Tools](tools-and-weapons#tools)|
 
 ## Obsidian Steel
 ## Obsidian Stick
