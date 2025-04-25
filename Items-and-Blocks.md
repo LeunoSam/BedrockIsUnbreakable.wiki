@@ -8,15 +8,6 @@
 |**Obtain**|Kill [Blue Slimes](blue-slime)|
 |**Use**|Craft [Tools](tools-and-weapons#tools), a [Blue Slime Block](#blue-slime-block) or a normal Slimeball with Yellow Dye|
 
-## Blue Slime Spawn Egg
-
-||Description|
-|-|-|
-|**Item**|![TODO Blue Slime Spawn Egg](-)|
-|**Recipe**|-|
-|**Obtain**|Cheats or Creative Mode|
-|**Use**|Spawn [Blue Slimes](blue-slime)|
-
 ## Crying Obsidian Ingot
 
 ||Description|
