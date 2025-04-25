@@ -6,7 +6,7 @@
 |**Item**|insert picture|
 |**Recipe**|-|
 |**Obtain**|Kill [Blue Slimes](https://github.com/LeunoSam/BedrockIsUnbreakable/wiki/Blue-Slime)|
-|**Use**|Craft [Tools](Tools-and-Weapons#Tools), a [Blue Slime Block](#blue-slime-block) or a normal Slimeball with Yellow Dye|
+|**Use**|Craft [Tools](tools-and-weapons#tools), a [Blue Slime Block](#blue-slime-block) or a normal Slimeball with Yellow Dye|
 
 ## Blue Slime Spawn Egg
 
