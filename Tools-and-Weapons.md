@@ -46,4 +46,4 @@
 |**Item**|insert picture|
 |**Recipe**|![Obsidian Knife](CraftingRecipes/ObsidianKnife.png)|
 |**Obtain**| Crafted with one [Obsidian Stick](items-and-blocks#obsidian-stick) and two [Obsidian Ingots](items-and-blocks#obsidian-ingot)|
-|**Use**| Usable as a Weapon and can be used to cut [Onions](items-and-blocks#onion) into [sliced Onions](items-and-blocks#sliced-onion)|
+|**Use**| The Knife can cut [Onions](items-and-blocks#onion) into [sliced Onions](items-and-blocks#sliced-onion) and is also usable as a fast Weapon. It has half the damage of a Netherite Sword but is twice as fast.|
