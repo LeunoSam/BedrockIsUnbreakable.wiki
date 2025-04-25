@@ -26,7 +26,7 @@
 ## Obsidian Shovel
 ||Description|
 |-|-|
-|**Item**|insert picture|
+|**Item**|![Obsidian Pickaxe](item/obsidian_shovel.png)|
 |**Recipe**|![Obsidian Shovel](CraftingRecipes/ObsidianShovel.png)|
 |**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-handle), one [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
 |**Use**|It is nearly as fast as a Gold Hoe while also having 1200 Hitpoints.|
