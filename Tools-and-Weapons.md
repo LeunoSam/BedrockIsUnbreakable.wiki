@@ -4,7 +4,7 @@
 |-|-|
 |**Item**|insert picture|
 |**Recipe**|![Obsidian Pickaxe](CraftingRecipes/ObsidianPickaxe.png)|
-|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-hanle), three [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
+|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-handle), three [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
 |**Use**|Can mine the same as a Diamond Pickaxe plus all the [Obsidian Blocks](items-and-blocks#blocks) added by the Mod. It is nearly as fast as a Gold Pickaxe while also having 1200 Hitpoints.|
 
 ## Obsidian Axe
@@ -12,7 +12,7 @@
 |-|-|
 |**Item**|insert picture|
 |**Recipe**|![Obsidian Axe](CraftingRecipes/ObsidianAxe.png)|
-|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-hanle), three [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
+|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-handle), three [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
 |**Use**|It is nearly as fast as a Gold Axe while also having 1200 Hitpoints.|
 
 ## Obsidian Hoe
@@ -20,7 +20,7 @@
 |-|-|
 |**Item**|insert picture|
 |**Recipe**|![Obsidian Hoe](CraftingRecipes/ObsidianHoe.png)|
-|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-hanle), two [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
+|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-handle), two [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
 |**Use**|It is nearly as fast as a Gold Hoe while also having 1200 Hitpoints.|
 
 ## Obsidian Shovel
@@ -28,7 +28,7 @@
 |-|-|
 |**Item**|insert picture|
 |**Recipe**|![Obsidian Shovel](CraftingRecipes/ObsidianShovel.png)|
-|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-hanle), one [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
+|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-handle), one [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
 |**Use**|It is nearly as fast as a Gold Hoe while also having 1200 Hitpoints.|
 
 ## Obsidian Steel Pickaxe
@@ -36,7 +36,7 @@
 |-|-|
 |**Item**|insert picture|
 |**Recipe**|![Obsidian Steel Pickaxe](CraftingRecipes/ObsidianSteelPickaxe.png)|
-|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-hanle), three [Obsidian Steel Ingots](items-and-blocks#obsidian-steel-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
+|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-handle), three [Obsidian Steel Ingots](items-and-blocks#obsidian-steel-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
 |**Use**|Can mine the same as a Diamond Pickaxe plus all the [Obsidian Blocks](items-and-blocks#blocks) added by the Mod. It is faster than a Gold Pickaxe and 2500 Hitpoints.|
 
 # Weapons
