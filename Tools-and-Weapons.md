@@ -37,7 +37,7 @@
 |**Item**|insert picture|
 |**Recipe**|![Obsidian Steel Pickaxe](CraftingRecipes/ObsidianSteelPickaxe.png)|
 |**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-handle), three [Obsidian Steel Ingots](items-and-blocks#obsidian-steel-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
-|**Use**|Can mine the same as a Diamond Pickaxe plus all the [Obsidian Blocks](items-and-blocks#blocks) added by the Mod. It is faster than a Gold Pickaxe and 2500 Hitpoints.|
+|**Use**|Can mine the same as a Diamond Pickaxe plus all the [Obsidian Blocks](items-and-blocks#blocks) added by the Mod. It is faster than a Gold Pickaxe and 2500 Hitpoints.<br>Furthermore, it provides the ability to destroy Bedrock with its right-click-action.|
 
 # Weapons
 ## Obsidian Knife
