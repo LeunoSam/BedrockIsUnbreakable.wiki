@@ -26,6 +26,16 @@
 |**Obtain**|Crafted with [Tears](#tear) and [Obsidian Ingot](#obsidian-ingot) or smelt Crying Obsidian in a Furnace or Blast Furnace|
 |**Use**|Craft [Obsidian Iron Alloy](#obsidian-iron-alloy) or [Block of Obsidian](#block-of-obsidian)|
 
+
+## Obsidian Handle
+
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|![Obsidian Handle Recipe](CraftingRecipes/ObsidianHandle.png)|
+|**Obtain**|Crafted with two [Obsidian Sticks](#obsidian-stick)|
+|**Use**|Craft [Tools](tools-and-weapons#tools)|
+
 ## Obsidian Ingot
 
 ||Description|
@@ -62,15 +72,6 @@
 |**Obtain**|Crafted with two [Obsidian Ingots](#obsidian-ingot)|
 |**Use**|Craft [Tools](tools-and-weapons#tools)|
 
-## Obsidian Handle
-
-||Description|
-|-|-|
-|**Item**|insert picture|
-|**Recipe**|![Obsidian Handle Recipe](CraftingRecipes/ObsidianHandle.png)|
-|**Obtain**|Crafted with two [Obsidian Sticks](#obsidian-stick)|
-|**Use**|Craft [Tools](tools-and-weapons#tools)|
-
 ## Onion
 
 ||Description|
@@ -78,11 +79,34 @@
 |**Item**|insert picture|
 |**Recipe**|-|
 |**Obtain**|Destroy [Onion Grass](#onion-grass)|
-|**Use**|Craft [Tools](tools-and-weapons#tools)|
+|**Use**|Can be used to obtain [Sliced Onions](#sliced-onion) or [Tears](#tear) and is compostable|
 
 ## Onion Bread
+
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|![Onion Bread Recipe](CraftingRecipes/OnionBread.png)|
+|**Obtain**|Crafted with six [Sliced Onions](#sliced-onion) and three Wheat|
+|**Use**|Food|
+
 ## Sliced Onion
+
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|-|
+|**Obtain**|Use right-click Action of [Obsidian Knife](tools-and-weapons#obsidian-knife) to cut [Onions](#onion) in your inventory|
+|**Use**|Is Food and is compostable|
+
 ## Tear
+
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|-|
+|**Obtain**|If you cut a [Onion](#onion) with an [Obsidian Knife](tools-and-weapons#obsidian-knife), you have a possibility 20% chance that a Tear spawns in your inventory. Additionally, all Mobs and Players with [Weeping Effect](weeping-potion#effect) will drop 0 - 4 Tears on death.|
+|**Use**|Is Food and is compostable|
 
 # Blocks
 
