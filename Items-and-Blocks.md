@@ -114,22 +114,34 @@
 
 ||Description|
 |-|-|
-|**Item**|![Block of Obsidian](block/obsidian_block.png)|
+|**Block**|![Block of Obsidian](block/obsidian_block.png)|
 |**Recipe**|![Block of Obsidian Recipe](CraftingRecipes/ObsidianBlock.png)|
 |**Obtain**|Crafted with fife [Obsidian Ingots](#obsidian-ingot) and four [Crying Obsidian Ingot](#crying-obsidian-ingot) |
 |**Use**|Craft stairs, slabs, [Obsidian Bricks](#obsidian-bricks); Build material|
 
 ## Blue Slime Block
 
-
+||Description|
+|-|-|
+|**Block**|![Blue Slime Block](block/blue_slime_block.png)|
+|**Recipe**|![Blue Slime Block Recipe](CraftingRecipes/SlimeBlock.png)|
+|**Obtain**|Crafted with nine [Blue Slime Balls](#blue-slime-ball)|
+|**Use**|Same functionality as a green Slime Block|
 
 ## Obsidian Bricks
 
 ||Description|
 |-|-|
-|**Item**|![Obsidian Bricks](block/obsidian_brick.png)|
+|**Block**|![Obsidian Bricks](block/obsidian_brick.png)|
 |**Recipe**|![Obsidian Bricks Recipe](CraftingRecipes/ObsidianBrick.png)|
 |**Obtain**|Crafted with four [Blocks of Obsidian](#block-of-obsidian)|
 |**Use**|Craft stairs, slabs; Build material|
 
 ## Onion Grass
+
+||Description|
+|-|-|
+|**Block**|![Onion Grass](block/onion_grass.png)|
+|**Recipe**|-|
+|**Obtain**|Spawns in Birch Forest, Dark Forest, Flower Forest, Forest, Meadow, Old Growth Birch Forest, Old Growth Pine Taiga, Old Growth Spruce Taiga, Plains, Sunflower Plains, Swamp, Taiga|
+|**Use**|Craft stairs, slabs; Build material|
