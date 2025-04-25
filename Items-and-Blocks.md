@@ -33,7 +33,7 @@
 |**Item**|insert picture|
 |**Recipe**|insert picture|
 |**Obtain**|Smelt Obsidian in a Furnace or Blast Furnace|
-|**Use**|Crafted [Obsidian Iron Alloy](#obsidian-iron-alloy), [Obsidian Stick](#obsidian-stick), [Block of Obsidian](#block-of-obsidian) or [Tools](tools-and-weapons#tools)|
+|**Use**|Crafte [Obsidian Iron Alloy](#obsidian-iron-alloy), [Obsidian Stick](#obsidian-stick), [Block of Obsidian](#block-of-obsidian) or [Tools](tools-and-weapons#tools)|
 
 ## Obsidian Iron Alloy
 
@@ -41,7 +41,7 @@
 |-|-|
 |**Item**|insert picture|
 |**Recipe**|insert picture|
-|**Obtain**|Craft with Iron, [Obsidian Ingot](#obsidian-ingot) and [Crying Obsidian Ingot](#crying-obsidian-ingot)|
+|**Obtain**|Crafted with Iron, [Obsidian Ingot](#obsidian-ingot) and [Crying Obsidian Ingot](#crying-obsidian-ingot)|
 |**Use**|Craft [Obsidian Iron Alloy](#obsidian-iron-alloy), [Obsidian Stick](#obsidian-stick), [Block of Obsidian](#block-of-obsidian) or [Tools](tools-and-weapons#tools)|
 
 ## Obsidian Steel
