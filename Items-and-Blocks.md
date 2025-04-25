@@ -114,8 +114,8 @@
 
 ||Description|
 |-|-|
-|**Item**|![Block of Obsidian](item/obsidian_block.png)|
-|**Recipe**|![Block of Obsidian](CraftingResipes/ObsidianBlock.png)|
+|**Item**|![Block of Obsidian](block/obsidian_block.png)|
+|**Recipe**|![Block of Obsidian Recipe](CraftingRecipes/ObsidianBlock.png)|
 |**Obtain**|Crafted with fife [Obsidian Ingots](#obsidian-ingot) and four [Crying Obsidian Ingot](#crying-obsidian-ingot) |
 |**Use**|Craft stairs, slabs, [Obsidian Bricks](#obsidian-bricks); Build material|
 
@@ -127,8 +127,8 @@
 
 ||Description|
 |-|-|
-|**Item**|![Obsidian Bricks](item/obsidian_brick.png)|
-|**Recipe**|![Obsidian Bricks](CraftingResipes/ObsidianBrick.png)|
+|**Item**|![Obsidian Bricks](block/obsidian_brick.png)|
+|**Recipe**|![Obsidian Bricks Recipe](CraftingRecipes/ObsidianBrick.png)|
 |**Obtain**|Crafted with four [Blocks of Obsidian](#block-of-obsidian)|
 |**Use**|Craft stairs, slabs; Build material|
 
