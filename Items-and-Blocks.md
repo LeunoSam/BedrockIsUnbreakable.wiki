@@ -105,7 +105,7 @@
 |-|-|
 |**Item**|![Tears](item/player_tears.png)|
 |**Recipe**|-|
-|**Obtain**|If you cut an [Onion](#onion) with an [Obsidian Knife](tools-and-weapons#obsidian-knife), you have a 20% chance that a Tear spawns in your inventory. Additionally, all Mobs and Players with [Weeping Effect](weeping-potion#effect) will drop 0 - 4 Tears on death.|
+|**Obtain**|If you cut an [Onion](#onion) with an [Obsidian Knife](tools-and-weapons#obsidian-knife), you have a 20% chance that a Tear spawns in your inventory. Additionally, all Mobs and Players with [Weeping Effect](weeping-potion#weeping-effect) will drop 0 - 4 Tears on death.|
 |**Use**|Craft [Crying Obsidian Ingot](#crying-obsidian-ingot)|
 
 # Blocks
