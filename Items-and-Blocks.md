@@ -33,7 +33,7 @@
 |**Item**|insert picture|
 |**Recipe**|-|
 |**Obtain**|Smelt Obsidian in a Furnace or Blast Furnace|
-|**Use**|Crafte [Obsidian Iron Alloy](#obsidian-iron-alloy), [Obsidian Stick](#obsidian-stick), [Block of Obsidian](#block-of-obsidian) or [Tools](tools-and-weapons#tools)|
+|**Use**|Craft [Obsidian Iron Alloy](#obsidian-iron-alloy), [Obsidian Stick](#obsidian-stick), [Block of Obsidian](#block-of-obsidian) or [Tools](tools-and-weapons#tools)|
 
 ## Obsidian Iron Alloy
 
@@ -45,9 +45,41 @@
 |**Use**|Craft [Obsidian Iron Alloy](#obsidian-iron-alloy), [Obsidian Stick](#obsidian-stick), [Block of Obsidian](#block-of-obsidian) or [Tools](tools-and-weapons#tools)|
 
 ## Obsidian Steel
+
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|-|
+|**Obtain**|Smelt [Obsidian Iron Alloy](#obsidian-iron-alloy) in a Blast Furnace|
+|**Use**|Craft [Tools](tools-and-weapons#tools)|
+
 ## Obsidian Stick
+
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|![Obsidian Stick Recipe](CraftingRecipes/ObsidianSticks.png)|
+|**Obtain**|Crafted with two [Obsidian Ingots](#obsidian-ingot)|
+|**Use**|Craft [Tools](tools-and-weapons#tools)|
+
 ## Obsidian Handle
+
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|![Obsidian Handle Recipe](CraftingRecipes/ObsidianHandle.png)|
+|**Obtain**|Crafted with two [Obsidian Sticks](#obsidian-stick)|
+|**Use**|Craft [Tools](tools-and-weapons#tools)|
+
 ## Onion
+
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|-|
+|**Obtain**|Destroy [Onion Grass](#onion-grass)|
+|**Use**|Craft [Tools](tools-and-weapons#tools)|
+
 ## Onion Bread
 ## Sliced Onion
 ## Tear
