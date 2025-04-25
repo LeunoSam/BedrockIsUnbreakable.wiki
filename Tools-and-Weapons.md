@@ -1,13 +1,49 @@
 # Tools
-## Obsidian Knife
+## Obsidian Pickaxe
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|![Obsidian Pickaxe](CraftingRecipes/ObsidianPickaxe.png)|
+|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-hanle), three [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
+|**Use**|Can mine the same as a Diamond Pickaxe plus all the [Obsidian Blocks](items-and-blocks#blocks) added by the Mod. It is nearly as fast as a Gold Pickaxe while also having 1200 Hitpoints.|
 
+## Obsidian Axe
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|![Obsidian Axe](CraftingRecipes/ObsidianAxe.png)|
+|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-hanle), three [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
+|**Use**|It is nearly as fast as a Gold Axe while also having 1200 Hitpoints.|
 
+## Obsidian Hoe
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|![Obsidian Hoe](CraftingRecipes/ObsidianHoe.png)|
+|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-hanle), two [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
+|**Use**|It is nearly as fast as a Gold Hoe while also having 1200 Hitpoints.|
+
+## Obsidian Shovel
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|![Obsidian Shovel](CraftingRecipes/ObsidianShovel.png)|
+|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-hanle), one [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
+|**Use**|It is nearly as fast as a Gold Hoe while also having 1200 Hitpoints.|
+
+## Obsidian Steel Pickaxe
+||Description|
+|-|-|
+|**Item**|insert picture|
+|**Recipe**|![Obsidian Steel Pickaxe](CraftingRecipes/ObsidianSteelPickaxe.png)|
+|**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-hanle), three [Obsidian Steel Ingots](items-and-blocks#obsidian-steel-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
+|**Use**|Can mine the same as a Diamond Pickaxe plus all the [Obsidian Blocks](items-and-blocks#blocks) added by the Mod. It is faster than a Gold Pickaxe and 2500 Hitpoints.|
 
 # Weapons
-
+## Obsidian Knife
 ||Description|
 |-|-|
 |**Item**|insert picture|
 |**Recipe**|![Obsidian Knife](CraftingRecipes/ObsidianKnife.png)|
-|**Obtain**| Crafted with one [Obsidian Stick](Items-and-Blocks#obsidian-stick) and two [Obsidian Ingots](items-and-blocks#obsidian-ingot)|
-|**Use**| Usable as a Weapon and can be used to cut [Onions](Items-and-Blocks#onion) into [sliced Onions](items-and-blocks#sliced-onion)|
+|**Obtain**| Crafted with one [Obsidian Stick](items-and-blocks#obsidian-stick) and two [Obsidian Ingots](items-and-blocks#obsidian-ingot)|
+|**Use**| Usable as a Weapon and can be used to cut [Onions](items-and-blocks#onion) into [sliced Onions](items-and-blocks#sliced-onion)|
