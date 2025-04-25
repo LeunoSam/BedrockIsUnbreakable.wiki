@@ -112,8 +112,24 @@
 
 ## Block of Obsidian
 
-
+||Description|
+|-|-|
+|**Item**|![Block of Obsidian](item/obsidian_block.png)|
+|**Recipe**|![Block of Obsidian](CraftingResipes/ObsidianBlock.png)|
+|**Obtain**|Crafted with fife [Obsidian Ingots](#obsidian-ingot) and four [Crying Obsidian Ingot](#crying-obsidian-ingot) |
+|**Use**|Craft stairs, slabs, [Obsidian Bricks](#obsidian-bricks); Build material|
 
 ## Blue Slime Block
+
+
+
 ## Obsidian Bricks
+
+||Description|
+|-|-|
+|**Item**|![Obsidian Bricks](item/obsidian_brick.png)|
+|**Recipe**|![Obsidian Bricks](CraftingResipes/ObsidianBrick.png)|
+|**Obtain**|Crafted with four [Blocks of Obsidian](#block-of-obsidian)|
+|**Use**|Craft stairs, slabs; Build material|
+
 ## Onion Grass
