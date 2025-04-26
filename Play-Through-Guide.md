@@ -7,7 +7,7 @@ The goal of this guide is obtaining one [Obsidian Steel Pickaxe](tools-and-weapo
 - 1 [Blue Slimeball](items-and-blocks#blue-slimeball)
 
 ## Prerequisites 
-You need at least a Diamond Pickaxe and access to Lava or ideally an Abandoned Portals. 
+You need at least a Diamond Pickaxe and access to Lava or ideally abandoned Portals. 
 
 ## Onion Route
 
