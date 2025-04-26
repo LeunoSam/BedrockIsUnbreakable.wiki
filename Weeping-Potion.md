@@ -1,6 +1,6 @@
 # Brewing
 
-A Weeping Potion is brewed with Awkward Potions as input and a [Tear](items-and-blocks#tear) as ingredient. This potion has a duration of 20 seconds. A splash or lingering Potion can be brewed like in vanilla minecraft.
+A Weeping Potion is brewed with Awkward Potions as input and a [Tear](items-and-blocks#tear) as ingredient. This potion has a duration of 20 seconds. A splash or lingering potion can be brewed like in vanilla minecraft.
 
 # Weeping Effect
 
