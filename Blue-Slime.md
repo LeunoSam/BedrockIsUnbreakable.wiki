@@ -1,5 +1,5 @@
 # Spawn
-Blue Slimes can only spawn above 100 blocks, it has to be day-time and they can only spawn in these biomes:
+Blue Slimes can only spawn above 100 blocks during day-time and they can only spawn in these biomes:
 <table>
   <tr> <td>Birch Forest</td>  <td>Jagged Peaks</td>            <td>Snowy Plains</td>     </tr>
   <tr> <td>Dark Forest</td>   <td>Meadow</td>                  <td>Snowy Slopes</td>     </tr>
