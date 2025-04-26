@@ -28,7 +28,7 @@ You need at least a Diamond Pickaxe and access to Lava or ideally an Abandoned P
 
 ## Weeping Potion Route
 
-Generally done like the Onion Route, but instead of farming 1 Million Onions or something you are fine with 5 (probably). You need Access to Nether Warts, though. Here is the alternative way to obtain 36 Tears:
+Generally done like the Onion Route, but instead of farming 1 Million Onions or something you are fine with 5 (probably). You need access to Nether Warts, though. Here is the alternative way to obtain 36 Tears:
 
 1. Obtain 1 Tear by cutting about 5 Onions
 2. Breed at least 20 Mobs (Chickens are recommended) 
