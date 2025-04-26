@@ -70,7 +70,7 @@
 |**Item**|![Onion](item/onion.png)|
 |**Recipe**|-|
 |**Obtain**|Destroy [Onion Grass](#onion-grass)|
-|**Use**|Can be used to obtain [Sliced Onions](#sliced-onion) or [Tears](#tear) and is compostable|
+|**Use**|Can be used to obtain [Sliced Onions](#sliced-onion) or [Tears](#tear) and is compostable. It can be planted and harvested.|
 
 ## Onion Bread
 
