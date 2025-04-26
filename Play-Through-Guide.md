@@ -15,7 +15,7 @@ You need at least a Diamond Pickaxe and access to Lava or ideally abandoned Port
 3. Blast the Crying Obsidian into 10 [Crying Obsidian Ingots](items-and-blocks#crying-obsidian-ingot)
 4. Craft 4 [Obsidian Sticks](items-and-blocks#obsidian-stick)
 5. Craft 1 [Obsidian Handle](items-and-blocks#obsidian-handle) with your Obsidian Sticks
-6. Craft 3 [Obsidian Iron Alloy](items-and-blocks#obsidian-iron-alloy) With your Obsidian Ingots, Crying Obsidian Ingots and Iron Ingots
+6. Craft 3 [Obsidian Iron Alloy](items-and-blocks#obsidian-iron-alloy) with your Obsidian Ingots, Crying Obsidian Ingots and Iron Ingots
 7. Blast the Alloy into [Obsidian Steel](items-and-blocks#obsidian-steel)
 8. Find a [Blue Slime](blue-slime) and kill it to obtain 1 BLue Slimeball
 9. Craft the [Obsidian Steel Pickaxe](tools-and-weapons#obsidian-steel-pickaxe)
@@ -32,7 +32,7 @@ You need at least a Diamond Pickaxe and access to Lava or ideally abandoned Port
 8. Cut the Onions with the Obsidian Knife to obtain 36 [Tears](items-and-blocks#tear)
 9. Craft 9 [Crying Obsidian Ingots](items-and-blocks#crying-obsidian-ingot) with your Tears and left over Obsidian Ingots
 10. Craft 1 [Obsidian Handle](items-and-blocks#obsidian-handle) with your left over Obsidian Sticks
-11. Craft 3 [Obsidian Iron Alloy](items-and-blocks#obsidian-iron-alloy) With your Obsidian Ingots, Crying Obsidian Ingots and Iron Ingots
+11. Craft 3 [Obsidian Iron Alloy](items-and-blocks#obsidian-iron-alloy) with your Obsidian Ingots, Crying Obsidian Ingots and Iron Ingots
 12. Blast the Alloy into [Obsidian Steel](items-and-blocks#obsidian-steel)
 13. Find a [Blue Slime](blue-slime) and kill it to obtain 1 BLue Slimeball
 14. Craft the [Obsidian Steel Pickaxe](tools-and-weapons#obsidian-steel-pickaxe)
