@@ -11,4 +11,4 @@ A Blue Slime spawns in these biomes:
 Additionally, Blue Slimes can only spawn above 100 blocks and it has to be day-time.
 
 # Drops
-Blue Slimes drop like normal Slimes slimeballs, these are [Blue Slimeballs](items-and-blocks#blue-slimeball).
+Blue Slimes drop like normal Slimes slimeballs, these are [Blue Slimeballs](items-and-blocks#blue-slimeball). [Blue Slimeballs](items-and-blocks#blue-slimeball) are essential for crafting [Tools](tools-and-weapons#tools).
