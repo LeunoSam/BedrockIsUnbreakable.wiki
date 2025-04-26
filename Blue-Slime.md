@@ -1,5 +1,5 @@
 # Spawn
-A Blue Slime spawns in these biomes:
+Blue Slimes spawn in these biomes:
 <table>
   <tr> <td>Birch Forest</td>  <td>Jagged Peaks</td>            <td>Snowy Plains</td>     </tr>
   <tr> <td>Dark Forest</td>   <td>Meadow</td>                  <td>Snowy Slopes</td>     </tr>
