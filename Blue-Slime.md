@@ -12,4 +12,4 @@ Blue Slimes can only spawn **above 100 blocks** during **day-time** and they can
 **Pro-Gamer Tip:** If a Blue Slime spawns, it is logged in your console.
 
 # Drops
-Blue Slimes drop like normal Slimes slimeballs, but these are blue. [Blue Slimeballs](items-and-blocks#blue-slimeball) are essential for crafting [Tools](tools-and-weapons#tools).
+Blue Slimes drop slimeballs like normal Slimes, but those are blue. [Blue Slimeballs](items-and-blocks#blue-slimeball) are essential for crafting [Tools](tools-and-weapons#tools).
