@@ -35,7 +35,7 @@ Generally done like the Onion Route, but instead of farming 1 Million Onions or 
 3. Brew a [Splash Potion of Weeping](weeping-potion)
 4. Throw it onto all Mobs and kill them
 
-Congratulations! By Doing this Blood Ritual you obtained 36 Tears. Not Enough? Do it again!
+Congratulations! By doing this blood ritual you obtained 36 Tears. Not Enough? Do it again!
 
 ## Crying Obsidian Route 
 1. Mine 6 Obsidian, 5 Crying Obsidian and 9 Iron Ingots
