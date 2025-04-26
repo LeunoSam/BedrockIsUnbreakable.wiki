@@ -1,5 +1,5 @@
 # Spawn
-Blue Slimes spawn in these biomes:
+Blue Slimes can only spawn above 100 blocks, it has to be day-time and they can only spawn in these biomes:
 <table>
   <tr> <td>Birch Forest</td>  <td>Jagged Peaks</td>            <td>Snowy Plains</td>     </tr>
   <tr> <td>Dark Forest</td>   <td>Meadow</td>                  <td>Snowy Slopes</td>     </tr>
@@ -8,7 +8,6 @@ Blue Slimes spawn in these biomes:
   <tr> <td>Frozen Peaks</td>  <td>Old Growth Spruce Taiga</td> <td>Taiga</td>            </tr>
   <tr> <td>Grove</td>         <td>Plains</td>                  <td>-</td>                </tr>
 </table>
-Additionally, Blue Slimes can only spawn above 100 blocks and it has to be day-time. 
 
 **Pro-Gamer Tip:** If a Blue Slime spawns, it is logged in your console.
 
