@@ -1,4 +1,4 @@
-# Guide
+# General Information
 
 The goal of this guide is obtaining one [Obsidian Steel Pickaxe](tools-and-weapons#obsidian-steel-pickaxe). You need the following resources for that:
 - 6 Obsidian and 5 Crying Obsidian
@@ -6,10 +6,21 @@ The goal of this guide is obtaining one [Obsidian Steel Pickaxe](tools-and-weapo
 - 9 Iron Ingots
 - 1 [Blue Slimeball](items-and-blocks#blue-slimeball)
 
-## Prerequisites 
+# Prerequisites 
 You need at least a Diamond Pickaxe and access to Lava or ideally abandoned Portals. 
 
-## Onion Route
+# Crying Obsidian Route 
+1. Mine 6 Obsidian, 5 Crying Obsidian and 9 Iron Ingots
+2. Blast the Obsidian into 12 [Obsidian Ingots](items-and-blocks#obsidian-ingot)
+3. Blast the Crying Obsidian into 10 [Crying Obsidian Ingots](items-and-blocks#crying-obsidian-ingot)
+4. Craft 4 [Obsidian Sticks](items-and-blocks#obsidian-stick)
+5. Craft 1 [Obsidian Handle](items-and-blocks#obsidian-handle) with your Obsidian Sticks
+6. Craft 3 [Obsidian Iron Alloy](items-and-blocks#obsidian-iron-alloy) With your Obsidian Ingots, Crying Obsidian Ingots and Iron Ingots
+7. Blast the Alloy into [Obsidian Steel](items-and-blocks#obsidian-steel)
+8. Find a [Blue Slime](blue-slime) and kill it to obtain 1 BLue Slimeball
+9. Craft the [Obsidian Steel Pickaxe](tools-and-weapons#obsidian-steel-pickaxe)
+
+# Onion Route
 
 1. Find [Onion Grass](items-and-blocks#onion-grass), it is generally found in green Biomes like Forest and Plains
 2. Destroy enough Onion Grass to get at least one [Onion](items-and-blocks#onion)
@@ -26,7 +37,7 @@ You need at least a Diamond Pickaxe and access to Lava or ideally abandoned Port
 13. Find a [Blue Slime](blue-slime) and kill it to obtain 1 BLue Slimeball
 14. Craft the [Obsidian Steel Pickaxe](tools-and-weapons#obsidian-steel-pickaxe)
 
-## Weeping Potion Route
+# Weeping Potion Route
 
 Generally done like the Onion Route, but instead of farming 1 Million Onions or something you are fine with 5 (probably). You need access to Nether Warts, though. Here is the alternative way to obtain 36 Tears:
 
@@ -36,14 +47,3 @@ Generally done like the Onion Route, but instead of farming 1 Million Onions or 
 4. Throw it onto all Mobs and kill them
 
 Congratulations! By doing this blood ritual you obtained 36 Tears. Not Enough? Do it again!
-
-## Crying Obsidian Route 
-1. Mine 6 Obsidian, 5 Crying Obsidian and 9 Iron Ingots
-2. Blast the Obsidian into 12 [Obsidian Ingots](items-and-blocks#obsidian-ingot)
-3. Blast the Crying Obsidian into 10 [Crying Obsidian Ingots](items-and-blocks#crying-obsidian-ingot)
-4. Craft 4 [Obsidian Sticks](items-and-blocks#obsidian-stick)
-5. Craft 1 [Obsidian Handle](items-and-blocks#obsidian-handle) with your Obsidian Sticks
-6. Craft 3 [Obsidian Iron Alloy](items-and-blocks#obsidian-iron-alloy) With your Obsidian Ingots, Crying Obsidian Ingots and Iron Ingots
-7. Blast the Alloy into [Obsidian Steel](items-and-blocks#obsidian-steel)
-8. Find a [Blue Slime](blue-slime) and kill it to obtain 1 BLue Slimeball
-9. Craft the [Obsidian Steel Pickaxe](tools-and-weapons#obsidian-steel-pickaxe)
