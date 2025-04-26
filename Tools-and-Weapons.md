@@ -5,7 +5,7 @@
 |**Item**|![Obsidian Pickaxe](item/obsidian_pickaxe.png)|
 |**Recipe**|![Obsidian Pickaxe](CraftingRecipes/ObsidianPickaxe.png)|
 |**Obtain**|Crafted with one [Obsidian Handle](items-and-blocks#obsidian-handle), three [Obsidian Ingots](items-and-blocks#obsidian-ingot) and one [Blue Slimeball](items-and-blocks#blue-slimeball)|
-|**Use**|Can mine the same as a Diamond Pickaxe plus all the [Obsidian Blocks](items-and-blocks#blocks) added by the Mod. It is nearly as fast as a Gold Pickaxe while also having 1200 Hitpoints.|
+|**Use**|Can mine the same as a Diamond Pickaxe plus all the [Obsidian Blocks](items-and-blocks#blocks) added by Bedrock is Unbreakable. It is nearly as fast as a Gold Pickaxe while also having 1200 Hitpoints.|
 
 ## Obsidian Axe
 ||Description|
