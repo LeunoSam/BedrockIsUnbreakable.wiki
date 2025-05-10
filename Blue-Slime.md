@@ -1,4 +1,6 @@
 # Spawn
+**Attention: wiki currently not up to date with version 1.3!**
+
 Blue Slimes can only spawn **above 100 blocks** during **day-time** and they can only spawn in these biomes:
 <table>
   <tr> <td>Birch Forest</td>  <td>Jagged Peaks</td>            <td>Snowy Plains</td>     </tr>
@@ -8,8 +10,6 @@ Blue Slimes can only spawn **above 100 blocks** during **day-time** and they can
   <tr> <td>Frozen Peaks</td>  <td>Old Growth Spruce Taiga</td> <td>Taiga</td>            </tr>
   <tr> <td>Grove</td>         <td>Plains</td>                  <td>-</td>                </tr>
 </table>
-
-**Pro-Gamer Tip:** If a Blue Slime spawns, it is logged in your console.
 
 # Drops
 Blue Slimes drop slimeballs like normal Slimes, but those are blue. [Blue Slimeballs](items-and-blocks#blue-slimeball) are essential for crafting [Tools](tools-and-weapons#tools).
